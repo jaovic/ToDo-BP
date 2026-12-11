@@ -32,7 +32,7 @@ export class ValidateUserService implements IValidateUserService {
     } catch (error) {
       return null;
     }
-    const isValid = bcrypt.compare(password, user.password);
+    const isValid = await bcrypt.compare(password, user.password);
     if (!isValid) return null;
     return true;
   }
