@@ -1,5 +1,5 @@
 
-FROM node:18.5.0
+FROM node:22
 
 WORKDIR /usr/src/api
 
